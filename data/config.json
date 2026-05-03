@@ -1,0 +1,12 @@
+{
+  "include_subfolders": false,
+  "ignore_hidden": true,
+  "auto_organize_new_files": false,
+  "create_category_folders": true,
+  "monitor_settle_seconds": 3.0,
+  "last_folder": "",
+  "custom_rules": {},
+  "stats_files_per_category": {},
+  "total_organized": 0,
+  "last_organized_iso": null
+}
